@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Customer Support Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div>
+            <h1>AI Customer Support Assistant</h1>
+            <p>After-sales support system for motorcycle products</p>
+        </div>
+        <div class="nav-links">
+            <a href="{{ url_for('index') }}">Chat</a>
+            <a href="{{ url_for('knowledge_base') }}">Knowledge Base</a>
+            <a href="{{ url_for('history') }}">History</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

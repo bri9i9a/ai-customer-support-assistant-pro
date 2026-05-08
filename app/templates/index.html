@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div>
+        <h2>Smart After-Sales Support</h2>
+        <p>
+            Ask a question about motorcycle parts, warranty, spare parts,
+            technical problems, or troubleshooting.
+        </p>
+    </div>
+    <div class="language-card">
+        <strong>Multilingual Candidate Advantage</strong>
+        <span>Designed by Ilyas El Ansssar — Arabic, French, English, Spanish</span>
+    </div>
+</section>
+
+<section class="chat-layout">
+    <div class="suggestions">
+        <h3>Try asking</h3>
+        <button onclick="fillQuestion('My motorcycle battery is not charging')">Battery not charging</button>
+        <button onclick="fillQuestion('How can I check brake problems?')">Brake problem</button>
+        <button onclick="fillQuestion('What should I do if the engine is overheating?')">Engine overheating</button>
+        <button onclick="fillQuestion('How do I request spare parts?')">Request spare parts</button>
+        <button onclick="fillQuestion('What is the warranty period?')">Warranty period</button>
+        <button onclick="fillQuestion('The motorcycle chain is making noise')">Chain noise</button>
+    </div>
+
+    <div class="chat-card">
+        <div id="chat-box" class="chat-box">
+            <div class="message assistant">
+                Hello! I am your motorcycle customer support assistant. How can I help you today?
+            </div>
+        </div>
+
+        <form id="chat-form" class="chat-form">
+            <input id="message-input" type="text" placeholder="Type your support question..." autocomplete="off">
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+{% endblock %}

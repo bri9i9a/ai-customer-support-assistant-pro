@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="panel">
+    <h2>Recent Support Conversations</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>User Message</th>
+                <th>Category</th>
+                <th>Confidence</th>
+                <th>Assistant Response</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in conversations %}
+            <tr>
+                <td>{{ item.created_at }}</td>
+                <td>{{ item.user_message }}</td>
+                <td>{{ item.matched_category }}</td>
+                <td>{{ item.confidence }}%</td>
+                <td>{{ item.assistant_response }}</td>
+            </tr>
+            {% else %}
+            <tr>
+                <td colspan="5">No conversations yet.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endblock %}

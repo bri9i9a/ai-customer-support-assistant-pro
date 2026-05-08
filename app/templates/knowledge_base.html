@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="panel">
+    <div class="panel-header">
+        <h2>Support Knowledge Base</h2>
+        <form method="GET" class="search-form">
+            <input type="text" name="search" value="{{ search }}" placeholder="Search FAQ, category, keyword...">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+
+    <div class="faq-grid">
+        {% for faq in faqs %}
+        <div class="faq-card">
+            <span>{{ faq.category }}</span>
+            <h3>{{ faq.question }}</h3>
+            <p>{{ faq.answer }}</p>
+            <small>Keywords: {{ faq.keywords }}</small>
+        </div>
+        {% else %}
+        <p>No FAQ results found.</p>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

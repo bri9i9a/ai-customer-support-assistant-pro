@@ -1,0 +1,251 @@
+[
+  {
+    "category": "Battery",
+    "question": "My motorcycle battery is not charging",
+    "keywords": [
+      "battery",
+      "charging",
+      "charge",
+      "not charging",
+      "power",
+      "voltage",
+      "12v",
+      "dead battery",
+      "batterie",
+      "charge",
+      "بطارية",
+      "cargar",
+      "bateria"
+    ],
+    "answer": "Battery charging problems are usually caused by loose terminals, a weak battery, damaged fuse, bad regulator/rectifier, or alternator issue. First, check that the terminals are clean and tight. Then measure voltage: a healthy battery is usually around 12.6V when off and 13.5V–14.5V when running. If voltage does not rise when the engine is running, the charging system needs inspection."
+  },
+  {
+    "category": "Starting Problem",
+    "question": "The motorcycle does not start",
+    "keywords": [
+      "not start",
+      "won't start",
+      "starting",
+      "starter",
+      "ignition",
+      "clicking",
+      "engine won't start",
+      "demarrer",
+      "démarrer",
+      "no arranca",
+      "تشغيل",
+      "لا تعمل"
+    ],
+    "answer": "If the motorcycle does not start, check the battery first. If you hear clicking, the battery may be weak. If there is no sound, check the fuse, ignition switch, side-stand switch, and starter relay. If the starter works but the engine does not run, check fuel level, spark plug, air filter, and fuel pump."
+  },
+  {
+    "category": "Brake System",
+    "question": "How can I check brake problems?",
+    "keywords": [
+      "brake",
+      "brakes",
+      "braking",
+      "brake pads",
+      "disc",
+      "soft brake",
+      "brake fluid",
+      "frein",
+      "frenos",
+      "فرامل"
+    ],
+    "answer": "Brake problems are safety-critical. Check brake pad thickness, brake fluid level, disc condition, and brake line leakage. A soft brake lever may mean air in the brake line or low fluid. Grinding noise usually means worn pads. Do not ride if braking performance is weak."
+  },
+  {
+    "category": "Engine",
+    "question": "What should I do if the engine is overheating?",
+    "keywords": [
+      "engine",
+      "overheating",
+      "hot",
+      "temperature",
+      "cooling",
+      "radiator",
+      "coolant",
+      "surchauffe",
+      "caliente",
+      "محرك",
+      "حرارة"
+    ],
+    "answer": "Stop safely and let the engine cool. Check coolant level, radiator blockage, oil level, cooling fan, and possible leaks. Do not open the radiator cap when hot. Repeated overheating can damage the engine, so the motorcycle should be inspected by a technician."
+  },
+  {
+    "category": "Oil",
+    "question": "When should I change engine oil?",
+    "keywords": [
+      "oil",
+      "engine oil",
+      "change oil",
+      "lubricant",
+      "maintenance",
+      "huile",
+      "aceite",
+      "زيت"
+    ],
+    "answer": "Oil change intervals depend on the motorcycle model and usage. In general, check the user manual and replace oil regularly based on mileage or time. If oil looks very dark, smells burnt, or the engine sounds rough, change it earlier. Always use the recommended oil grade."
+  },
+  {
+    "category": "Chain",
+    "question": "The motorcycle chain is making noise",
+    "keywords": [
+      "chain",
+      "noise",
+      "transmission",
+      "loose",
+      "sprocket",
+      "lubricate",
+      "chaine",
+      "cadena",
+      "سلسلة"
+    ],
+    "answer": "A noisy chain may be dry, loose, too tight, or worn. Clean and lubricate the chain, then check chain slack according to the user manual. Inspect the sprocket teeth. If teeth are sharp or bent, the chain and sprockets may need replacement."
+  },
+  {
+    "category": "Electrical",
+    "question": "My headlight is not working",
+    "keywords": [
+      "headlight",
+      "light",
+      "lamp",
+      "electrical",
+      "led",
+      "fuse",
+      "wiring",
+      "phare",
+      "luz",
+      "مصباح"
+    ],
+    "answer": "Check the bulb or LED module, fuse, wiring connector, battery, and handlebar switch. If several electrical parts are not working, inspect the main fuse and battery first. If only the headlight fails, the bulb/module or connector is likely the issue."
+  },
+  {
+    "category": "Fuel System",
+    "question": "The motorcycle loses power while riding",
+    "keywords": [
+      "loses power",
+      "low power",
+      "acceleration",
+      "fuel",
+      "fuel pump",
+      "carburetor",
+      "injector",
+      "puissance",
+      "potencia",
+      "وقود"
+    ],
+    "answer": "Power loss can come from dirty air filter, clogged fuel filter, weak fuel pump, bad spark plug, injector/carburetor problem, or low-quality fuel. Start by checking air filter, spark plug, and fuel quality. If the issue happens under acceleration, inspect fuel delivery."
+  },
+  {
+    "category": "Tires",
+    "question": "What tire pressure should I use?",
+    "keywords": [
+      "tire",
+      "tyre",
+      "pressure",
+      "wheel",
+      "pneu",
+      "neumatico",
+      "إطار",
+      "ضغط"
+    ],
+    "answer": "Correct tire pressure depends on the motorcycle model, tire size, and load. Check the user manual or tire pressure label. Low pressure can cause poor handling and tire wear. High pressure can reduce grip and comfort."
+  },
+  {
+    "category": "Warranty",
+    "question": "What is covered by warranty?",
+    "keywords": [
+      "warranty",
+      "guarantee",
+      "coverage",
+      "repair",
+      "claim",
+      "garantie",
+      "garantía",
+      "ضمان"
+    ],
+    "answer": "Warranty usually covers manufacturing defects, but not damage caused by accidents, misuse, unauthorized modification, or lack of maintenance. Customers should provide invoice, serial number/VIN, photos, and maintenance records for warranty evaluation."
+  },
+  {
+    "category": "Spare Parts",
+    "question": "How do I request spare parts?",
+    "keywords": [
+      "spare",
+      "parts",
+      "replacement",
+      "component",
+      "order",
+      "part number",
+      "pièces",
+      "repuestos",
+      "قطع غيار"
+    ],
+    "answer": "To request spare parts, provide motorcycle model, VIN/serial number, part name, quantity, photos of the damaged part, and delivery location. This helps confirm compatibility and avoid wrong orders."
+  },
+  {
+    "category": "After-Sales Support",
+    "question": "How can I contact technical support?",
+    "keywords": [
+      "support",
+      "contact",
+      "technician",
+      "help",
+      "service",
+      "after sales",
+      "customer service",
+      "assistance",
+      "soporte",
+      "دعم"
+    ],
+    "answer": "For technical support, provide your name, country, motorcycle model, VIN/serial number, issue description, photos/videos, and previous repair history. Clear information helps the support team diagnose faster."
+  },
+  {
+    "category": "Noise",
+    "question": "There is strange noise from the motorcycle",
+    "keywords": [
+      "noise",
+      "sound",
+      "rattle",
+      "vibration",
+      "knocking",
+      "strange sound",
+      "bruit",
+      "ruido",
+      "صوت"
+    ],
+    "answer": "Strange noise can come from chain, engine, loose bolts, exhaust, brakes, or suspension. Try to identify when it happens: idle, acceleration, braking, or turning. Stop riding if the noise is loud, metallic, or linked to braking/engine problems."
+  },
+  {
+    "category": "Delivery",
+    "question": "How can I track my delivery?",
+    "keywords": [
+      "delivery",
+      "shipping",
+      "track",
+      "logistics",
+      "order",
+      "shipment",
+      "livraison",
+      "envio",
+      "توصيل"
+    ],
+    "answer": "Use your order number or tracking number to check logistics status. If there is no update for several days, contact the seller, logistics provider, or after-sales team with your order information."
+  },
+  {
+    "category": "Maintenance",
+    "question": "What regular maintenance should I do?",
+    "keywords": [
+      "maintenance",
+      "service",
+      "inspection",
+      "regular",
+      "check",
+      "entretien",
+      "mantenimiento",
+      "صيانة"
+    ],
+    "answer": "Regular maintenance includes checking engine oil, brakes, tire pressure, chain tension/lubrication, lights, battery, coolant, air filter, and bolts. Follow the maintenance schedule in the user manual to keep the motorcycle safe and reliable."
+  }
+]
